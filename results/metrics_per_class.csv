@@ -1,0 +1,10 @@
+attack_class,test_samples,SQLI-Guard (proposed),Single-layer regex [7],Keyword blacklist,"ML char n-gram [11],[13]"
+boolean_blind,139,94.96,51.8,100.0,100.0
+comment,75,90.67,54.67,100.0,100.0
+error_based,81,100.0,56.79,100.0,100.0
+nosql_operator,39,100.0,10.26,100.0,100.0
+obfuscated,87,100.0,65.52,100.0,100.0
+piggy_backed,107,100.0,82.24,100.0,100.0
+tautology,144,100.0,46.53,99.31,100.0
+time_blind,79,100.0,83.54,100.0,100.0
+union,149,100.0,66.44,100.0,100.0

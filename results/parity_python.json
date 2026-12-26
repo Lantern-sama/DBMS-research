@@ -1,0 +1,15 @@
+{
+  "python_full_corpus": {
+    "tp": 2957,
+    "fp": 10,
+    "tn": 2990,
+    "fn": 43,
+    "accuracy": 99.12,
+    "precision": 99.66,
+    "recall": 98.57,
+    "f1": 99.11,
+    "fpr": 0.33
+  },
+  "stage1_released": 2432,
+  "stage1_released_malicious": 0
+}

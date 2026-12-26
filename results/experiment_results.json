@@ -1,0 +1,299 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1422-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "note": "detector-level experiment; database-level experiment is run separately by db_benchmark.py"
+  },
+  "corpus": {
+    "size": 6000,
+    "train": 4200,
+    "test": 1800,
+    "malicious": 3000,
+    "benign": 3000,
+    "seed": 42
+  },
+  "tuned_threshold": 2.5,
+  "threshold_sweep_best_train_f1": 99.09,
+  "detection": [
+    {
+      "detector": "SQLI-Guard (proposed)",
+      "tp": 886,
+      "fp": 1,
+      "tn": 899,
+      "fn": 14,
+      "accuracy": 99.17,
+      "precision": 99.89,
+      "recall": 98.44,
+      "f1": 99.16,
+      "fpr": 0.11
+    },
+    {
+      "detector": "Single-layer regex [7]",
+      "tp": 540,
+      "fp": 1,
+      "tn": 899,
+      "fn": 360,
+      "accuracy": 79.94,
+      "precision": 99.82,
+      "recall": 60.0,
+      "f1": 74.95,
+      "fpr": 0.11
+    },
+    {
+      "detector": "Keyword blacklist",
+      "tp": 899,
+      "fp": 174,
+      "tn": 726,
+      "fn": 1,
+      "accuracy": 90.28,
+      "precision": 83.78,
+      "recall": 99.89,
+      "f1": 91.13,
+      "fpr": 19.33
+    },
+    {
+      "detector": "ML char n-gram [11],[13]",
+      "tp": 900,
+      "fp": 0,
+      "tn": 900,
+      "fn": 0,
+      "accuracy": 100.0,
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "fpr": 0.0
+    }
+  ],
+  "latency": [
+    {
+      "detector": "SQLI-Guard (proposed)",
+      "mean_us": 10.59,
+      "median_us": 10.18,
+      "p95_us": 26.26,
+      "max_us": 50.31,
+      "throughput_per_sec": 94425.0
+    },
+    {
+      "detector": "Single-layer regex [7]",
+      "mean_us": 3.59,
+      "median_us": 3.09,
+      "p95_us": 9.11,
+      "max_us": 13.93,
+      "throughput_per_sec": 278456.0
+    },
+    {
+      "detector": "Keyword blacklist",
+      "mean_us": 0.52,
+      "median_us": 0.54,
+      "p95_us": 0.71,
+      "max_us": 1.09,
+      "throughput_per_sec": 1931633.0
+    },
+    {
+      "detector": "ML char n-gram [11],[13]",
+      "mean_us": 359.68,
+      "median_us": 344.81,
+      "p95_us": 450.47,
+      "max_us": 934.12,
+      "throughput_per_sec": 2780.0
+    }
+  ],
+  "per_class_recall": [
+    {
+      "attack_class": "boolean_blind",
+      "test_samples": 139,
+      "SQLI-Guard (proposed)": 94.96,
+      "Single-layer regex [7]": 51.8,
+      "Keyword blacklist": 100.0,
+      "ML char n-gram [11],[13]": 100.0
+    },
+    {
+      "attack_class": "comment",
+      "test_samples": 75,
+      "SQLI-Guard (proposed)": 90.67,
+      "Single-layer regex [7]": 54.67,
+      "Keyword blacklist": 100.0,
+      "ML char n-gram [11],[13]": 100.0
+    },
+    {
+      "attack_class": "error_based",
+      "test_samples": 81,
+      "SQLI-Guard (proposed)": 100.0,
+      "Single-layer regex [7]": 56.79,
+      "Keyword blacklist": 100.0,
+      "ML char n-gram [11],[13]": 100.0
+    },
+    {
+      "attack_class": "nosql_operator",
+      "test_samples": 39,
+      "SQLI-Guard (proposed)": 100.0,
+      "Single-layer regex [7]": 10.26,
+      "Keyword blacklist": 100.0,
+      "ML char n-gram [11],[13]": 100.0
+    },
+    {
+      "attack_class": "obfuscated",
+      "test_samples": 87,
+      "SQLI-Guard (proposed)": 100.0,
+      "Single-layer regex [7]": 65.52,
+      "Keyword blacklist": 100.0,
+      "ML char n-gram [11],[13]": 100.0
+    },
+    {
+      "attack_class": "piggy_backed",
+      "test_samples": 107,
+      "SQLI-Guard (proposed)": 100.0,
+      "Single-layer regex [7]": 82.24,
+      "Keyword blacklist": 100.0,
+      "ML char n-gram [11],[13]": 100.0
+    },
+    {
+      "attack_class": "tautology",
+      "test_samples": 144,
+      "SQLI-Guard (proposed)": 100.0,
+      "Single-layer regex [7]": 46.53,
+      "Keyword blacklist": 99.31,
+      "ML char n-gram [11],[13]": 100.0
+    },
+    {
+      "attack_class": "time_blind",
+      "test_samples": 79,
+      "SQLI-Guard (proposed)": 100.0,
+      "Single-layer regex [7]": 83.54,
+      "Keyword blacklist": 100.0,
+      "ML char n-gram [11],[13]": 100.0
+    },
+    {
+      "attack_class": "union",
+      "test_samples": 149,
+      "SQLI-Guard (proposed)": 100.0,
+      "Single-layer regex [7]": 66.44,
+      "Keyword blacklist": 100.0,
+      "ML char n-gram [11],[13]": 100.0
+    }
+  ],
+  "stage1_short_circuit_pct_all": 41.11,
+  "stage1_short_circuit_pct_benign": 82.22,
+  "zero_day": [
+    {
+      "held_out_family": "boolean_blind",
+      "samples": 401,
+      "guard_recall": 96.01,
+      "regex_recall": 58.85,
+      "ml_recall": 100.0
+    },
+    {
+      "held_out_family": "comment",
+      "samples": 273,
+      "guard_recall": 91.21,
+      "regex_recall": 63.37,
+      "ml_recall": 100.0
+    },
+    {
+      "held_out_family": "error_based",
+      "samples": 270,
+      "guard_recall": 100.0,
+      "regex_recall": 62.59,
+      "ml_recall": 100.0
+    },
+    {
+      "held_out_family": "nosql_operator",
+      "samples": 134,
+      "guard_recall": 100.0,
+      "regex_recall": 9.7,
+      "ml_recall": 32.09
+    },
+    {
+      "held_out_family": "obfuscated",
+      "samples": 266,
+      "guard_recall": 100.0,
+      "regex_recall": 64.66,
+      "ml_recall": 90.23
+    },
+    {
+      "held_out_family": "piggy_backed",
+      "samples": 358,
+      "guard_recall": 100.0,
+      "regex_recall": 79.05,
+      "ml_recall": 47.49
+    },
+    {
+      "held_out_family": "tautology",
+      "samples": 528,
+      "guard_recall": 99.43,
+      "regex_recall": 40.53,
+      "ml_recall": 82.01
+    },
+    {
+      "held_out_family": "time_blind",
+      "samples": 278,
+      "guard_recall": 100.0,
+      "regex_recall": 86.33,
+      "ml_recall": 93.17
+    },
+    {
+      "held_out_family": "union",
+      "samples": 492,
+      "guard_recall": 100.0,
+      "regex_recall": 69.11,
+      "ml_recall": 100.0
+    }
+  ],
+  "scalability": [
+    {
+      "corpus_size": 1000,
+      "guard_total_s": 0.0129,
+      "guard_qps": 77336.0,
+      "ml_batch_total_s": 0.0217,
+      "ml_batch_qps": 46084.0
+    },
+    {
+      "corpus_size": 5000,
+      "guard_total_s": 0.0655,
+      "guard_qps": 76314.0,
+      "ml_batch_total_s": 0.1023,
+      "ml_batch_qps": 48884.0
+    },
+    {
+      "corpus_size": 10000,
+      "guard_total_s": 0.1293,
+      "guard_qps": 77325.0,
+      "ml_batch_total_s": 0.2027,
+      "ml_batch_qps": 49338.0
+    },
+    {
+      "corpus_size": 25000,
+      "guard_total_s": 0.3472,
+      "guard_qps": 72012.0,
+      "ml_batch_total_s": 0.5806,
+      "ml_batch_qps": 43056.0
+    },
+    {
+      "corpus_size": 50000,
+      "guard_total_s": 0.6594,
+      "guard_qps": 75826.0,
+      "ml_batch_total_s": 1.1701,
+      "ml_batch_qps": 42730.0
+    }
+  ],
+  "false_positive_examples": [
+    "staff said to delete from the old folder and re-upload"
+  ],
+  "false_negative_examples": [
+    "admin'/**/SELECT/*comment*/ 1=1 -- AS t4",
+    "admin'   SELECT/*comment*/   1=1   -- AS t23",
+    "1   AND   (SELECT   COUNT(*)   FROM   accounts)>13   -- AS t83",
+    "'a AND (SELECT COUNT(*) FROM customers)>28 -- AS t90",
+    "'a AND (SELECT COUNT(*) FROM customers)>25 -- 6534 AS t69",
+    "'a AND (SELECT COUNT(*) FROM products)>14 -- 5740 AS t68",
+    "admin' /*!UNION*/ 1=1 -- 4486 AS t46",
+    "admin\" SE/**/LECT 1=1 -- AS t32",
+    "admin'/**/UN/**/ION  1=1  -- AS t62",
+    "1   AND   (SELECT   COUNT(*)   FROM   payments)>50   -- 2613 AS t32",
+    "admin'/**/SELECT/*comment*/ 1=1 -- AS t74",
+    "user=admin'   /**/SELECT/**/   1=1   -- 1741 AS t60",
+    "1  AND  (SELECT  COUNT(*)  FROM  sessions)>0  -- AS t50",
+    "'a AND (SELECT COUNT(*) FROM sessions)>42 -- AS t19"
+  ]
+}

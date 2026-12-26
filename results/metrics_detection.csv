@@ -1,0 +1,5 @@
+detector,tp,fp,tn,fn,accuracy,precision,recall,f1,fpr
+SQLI-Guard (proposed),886,1,899,14,99.17,99.89,98.44,99.16,0.11
+Single-layer regex [7],540,1,899,360,79.94,99.82,60.0,74.95,0.11
+Keyword blacklist,899,174,726,1,90.28,83.78,99.89,91.13,19.33
+"ML char n-gram [11],[13]",900,0,900,0,100.0,100.0,100.0,100.0,0.0

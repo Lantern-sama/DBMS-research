@@ -1,0 +1,5 @@
+detector,mean_us,median_us,p95_us,max_us,throughput_per_sec
+SQLI-Guard (proposed),10.59,10.18,26.26,50.31,94425.0
+Single-layer regex [7],3.59,3.09,9.11,13.93,278456.0
+Keyword blacklist,0.52,0.54,0.71,1.09,1931633.0
+"ML char n-gram [11],[13]",359.68,344.81,450.47,934.12,2780.0

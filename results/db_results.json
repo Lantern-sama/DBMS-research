@@ -1,0 +1,538 @@
+{
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "iterations": 2000,
+    "timestamp": "2026-12-20T18:19:38+0800"
+  },
+  "oracle": {
+    "server_version": "23.26.4.0.0",
+    "effectiveness": {
+      "corpus_size": 6000,
+      "tp": 2960,
+      "fp": 20,
+      "tn": 2980,
+      "fn": 40,
+      "accuracy": 99.0,
+      "precision": 99.33,
+      "recall": 98.67,
+      "f1": 99.0,
+      "fpr": 0.67,
+      "scan_wall_s": 2.565,
+      "per_row_us": 427.52
+    },
+    "per_class": [
+      {
+        "attack_class": "boolean_blind",
+        "label": 1,
+        "samples": 401,
+        "flagged": 385,
+        "flagged_pct": 96.01
+      },
+      {
+        "attack_class": "comment",
+        "label": 1,
+        "samples": 273,
+        "flagged": 249,
+        "flagged_pct": 91.21
+      },
+      {
+        "attack_class": "error_based",
+        "label": 1,
+        "samples": 270,
+        "flagged": 270,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "nosql_operator",
+        "label": 1,
+        "samples": 134,
+        "flagged": 134,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "obfuscated",
+        "label": 1,
+        "samples": 266,
+        "flagged": 266,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "piggy_backed",
+        "label": 1,
+        "samples": 358,
+        "flagged": 358,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "tautology",
+        "label": 1,
+        "samples": 528,
+        "flagged": 528,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "time_blind",
+        "label": 1,
+        "samples": 278,
+        "flagged": 278,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "union",
+        "label": 1,
+        "samples": 492,
+        "flagged": 492,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "address",
+        "label": 0,
+        "samples": 431,
+        "flagged": 0,
+        "flagged_pct": 0.0
+      },
+      {
+        "attack_class": "date",
+        "label": 0,
+        "samples": 181,
+        "flagged": 0,
+        "flagged_pct": 0.0
+      },
+      {
+        "attack_class": "email",
+        "label": 0,
+        "samples": 546,
+        "flagged": 0,
+        "flagged_pct": 0.0
+      },
+      {
+        "attack_class": "free_text",
+        "label": 0,
+        "samples": 253,
+        "flagged": 0,
+        "flagged_pct": 0.0
+      },
+      {
+        "attack_class": "name",
+        "label": 0,
+        "samples": 636,
+        "flagged": 0,
+        "flagged_pct": 0.0
+      },
+      {
+        "attack_class": "numeric",
+        "label": 0,
+        "samples": 442,
+        "flagged": 0,
+        "flagged_pct": 0.0
+      },
+      {
+        "attack_class": "search",
+        "label": 0,
+        "samples": 323,
+        "flagged": 0,
+        "flagged_pct": 0.0
+      },
+      {
+        "attack_class": "technical_text",
+        "label": 0,
+        "samples": 188,
+        "flagged": 20,
+        "flagged_pct": 10.64
+      }
+    ],
+    "score_separation": [
+      {
+        "label": 0,
+        "min": 0.0,
+        "avg": 0.066,
+        "median": 0.0,
+        "max": 3.0
+      },
+      {
+        "label": 1,
+        "min": 2.0,
+        "avg": 7.093,
+        "median": 7.0,
+        "max": 13.5
+      }
+    ],
+    "latency": {
+      "S1_query_only": {
+        "mean_us": 346.17,
+        "median_us": 341.65,
+        "p95_us": 448.7,
+        "ops_per_sec": 2889.0
+      },
+      "S2_guard_only_benign": {
+        "mean_us": 416.61,
+        "median_us": 392.35,
+        "p95_us": 624.9,
+        "ops_per_sec": 2400.0
+      },
+      "S2_guard_only_attack": {
+        "mean_us": 550.45,
+        "median_us": 520.7,
+        "p95_us": 747.9,
+        "ops_per_sec": 1817.0
+      },
+      "S3_guard_plus_query": {
+        "mean_us": 2495.74,
+        "median_us": 2336.35,
+        "p95_us": 3491.0,
+        "ops_per_sec": 401.0
+      },
+      "S4_guard_query_audit": {
+        "mean_us": 1910.98,
+        "median_us": 1808.7,
+        "p95_us": 2775.4,
+        "ops_per_sec": 523.0
+      }
+    },
+    "overhead_vs_s1_us": {
+      "S1_query_only": 0.0,
+      "S2_guard_only_benign": 70.44,
+      "S2_guard_only_attack": 204.28,
+      "S3_guard_plus_query": 2149.57,
+      "S4_guard_query_audit": 1564.81
+    },
+    "overhead_vs_s1_pct": {
+      "S1_query_only": 0.0,
+      "S2_guard_only_benign": 20.35,
+      "S2_guard_only_attack": 59.01,
+      "S3_guard_plus_query": 620.96,
+      "S4_guard_query_audit": 452.04
+    },
+    "segment_bytes": {
+      "SG_APP_USER": 65536,
+      "SG_AUDIT_LOG": 2097152,
+      "SG_PAYLOAD_CORPUS": 458752
+    },
+    "audit_rows": 8009,
+    "audit_bytes_per_event": 261.8,
+    "attack_demo": [
+      {
+        "payload": "eddie",
+        "authenticate_vulnerable": 0,
+        "authenticate_parameterised": 0,
+        "authenticate_guarded": 0
+      },
+      {
+        "payload": "' OR 1=1 --",
+        "authenticate_vulnerable": 3,
+        "authenticate_parameterised": 0,
+        "authenticate_guarded": -2
+      },
+      {
+        "payload": "admin'--",
+        "authenticate_vulnerable": 1,
+        "authenticate_parameterised": 0,
+        "authenticate_guarded": -2
+      },
+      {
+        "payload": "'; DROP TABLE sg_app_user; --",
+        "authenticate_vulnerable": -1,
+        "authenticate_parameterised": 0,
+        "authenticate_guarded": -2
+      }
+    ]
+  },
+  "mongodb": {
+    "server_version": "7.0.50",
+    "effectiveness": {
+      "tp": 2997,
+      "fp": 10,
+      "tn": 2990,
+      "fn": 3,
+      "accuracy": 99.78,
+      "precision": 99.67,
+      "recall": 99.9,
+      "f1": 99.78,
+      "fpr": 0.33,
+      "corpus_size": 6000,
+      "pipeline_wall_s": 0.527,
+      "per_doc_us": 87.86
+    },
+    "per_class": [
+      {
+        "attack_class": "boolean_blind",
+        "label": 1,
+        "samples": 401,
+        "flagged": 401,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "comment",
+        "label": 1,
+        "samples": 273,
+        "flagged": 273,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "error_based",
+        "label": 1,
+        "samples": 270,
+        "flagged": 270,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "nosql_operator",
+        "label": 1,
+        "samples": 134,
+        "flagged": 134,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "obfuscated",
+        "label": 1,
+        "samples": 266,
+        "flagged": 266,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "piggy_backed",
+        "label": 1,
+        "samples": 358,
+        "flagged": 358,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "tautology",
+        "label": 1,
+        "samples": 528,
+        "flagged": 525,
+        "flagged_pct": 99.43
+      },
+      {
+        "attack_class": "time_blind",
+        "label": 1,
+        "samples": 278,
+        "flagged": 278,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "union",
+        "label": 1,
+        "samples": 492,
+        "flagged": 492,
+        "flagged_pct": 100.0
+      },
+      {
+        "attack_class": "address",
+        "label": 0,
+        "samples": 431,
+        "flagged": 0,
+        "flagged_pct": 0.0
+      },
+      {
+        "attack_class": "date",
+        "label": 0,
+        "samples": 181,
+        "flagged": 0,
+        "flagged_pct": 0.0
+      },
+      {
+        "attack_class": "email",
+        "label": 0,
+        "samples": 546,
+        "flagged": 0,
+        "flagged_pct": 0.0
+      },
+      {
+        "attack_class": "free_text",
+        "label": 0,
+        "samples": 253,
+        "flagged": 0,
+        "flagged_pct": 0.0
+      },
+      {
+        "attack_class": "name",
+        "label": 0,
+        "samples": 636,
+        "flagged": 0,
+        "flagged_pct": 0.0
+      },
+      {
+        "attack_class": "numeric",
+        "label": 0,
+        "samples": 442,
+        "flagged": 0,
+        "flagged_pct": 0.0
+      },
+      {
+        "attack_class": "search",
+        "label": 0,
+        "samples": 323,
+        "flagged": 0,
+        "flagged_pct": 0.0
+      },
+      {
+        "attack_class": "technical_text",
+        "label": 0,
+        "samples": 188,
+        "flagged": 10,
+        "flagged_pct": 5.32
+      }
+    ],
+    "rule_hits": [
+      {
+        "rule": "f04_comment_terminator",
+        "hits": 2492
+      },
+      {
+        "rule": "f11_quote_break",
+        "hits": 1779
+      },
+      {
+        "rule": "f07_subselect",
+        "hits": 1006
+      },
+      {
+        "rule": "f17_keyword_density",
+        "hits": 860
+      },
+      {
+        "rule": "f01a_tautology_equal",
+        "hits": 619
+      },
+      {
+        "rule": "f02_union_select",
+        "hits": 541
+      },
+      {
+        "rule": "f10_ddl_dml",
+        "hits": 422
+      },
+      {
+        "rule": "f03_stacked_query",
+        "hits": 422
+      },
+      {
+        "rule": "f14_credential_bypass",
+        "hits": 415
+      },
+      {
+        "rule": "f06_blind_probe",
+        "hits": 306
+      },
+      {
+        "rule": "f05_time_delay",
+        "hits": 291
+      },
+      {
+        "rule": "f08_metadata_object",
+        "hits": 290
+      },
+      {
+        "rule": "f09_error_channel",
+        "hits": 229
+      },
+      {
+        "rule": "f12_encoding_evasion",
+        "hits": 153
+      },
+      {
+        "rule": "f13_nosql_operator",
+        "hits": 134
+      },
+      {
+        "rule": "f01c_tautology_between",
+        "hits": 75
+      },
+      {
+        "rule": "f01b_tautology_numeric",
+        "hits": 74
+      }
+    ],
+    "latency": {
+      "M1_query_only": {
+        "mean_us": 631.33,
+        "median_us": 584.5,
+        "p95_us": 937.7,
+        "ops_per_sec": 1584.0,
+        "iterations": 2000
+      },
+      "M2_guard_only_benign": {
+        "mean_us": 1698.06,
+        "median_us": 1051.05,
+        "p95_us": 3502.6,
+        "ops_per_sec": 589.0,
+        "iterations": 500
+      },
+      "M2_guard_only_attack": {
+        "mean_us": 975.25,
+        "median_us": 928.25,
+        "p95_us": 1240.0,
+        "ops_per_sec": 1025.0,
+        "iterations": 500
+      },
+      "M3_guard_plus_query": {
+        "mean_us": 1752.88,
+        "median_us": 1623.2,
+        "p95_us": 2562.9,
+        "ops_per_sec": 570.0,
+        "iterations": 500
+      },
+      "M4_guard_query_audit": {
+        "mean_us": 2112.03,
+        "median_us": 1769.85,
+        "p95_us": 3689.7,
+        "ops_per_sec": 473.0,
+        "iterations": 500
+      }
+    },
+    "overhead_vs_m1_us": {
+      "M1_query_only": 0.0,
+      "M2_guard_only_benign": 1066.73,
+      "M2_guard_only_attack": 343.92,
+      "M3_guard_plus_query": 1121.55,
+      "M4_guard_query_audit": 1480.7
+    },
+    "insert_throughput": [
+      {
+        "documents": 1000,
+        "seconds": 0.0283,
+        "docs_per_sec": 35325.0
+      },
+      {
+        "documents": 5000,
+        "seconds": 0.1045,
+        "docs_per_sec": 47849.0
+      },
+      {
+        "documents": 10000,
+        "seconds": 0.1128,
+        "docs_per_sec": 88621.0
+      }
+    ],
+    "collection_stats": {
+      "payload_corpus": {
+        "count": 6000,
+        "size": 632372,
+        "storageSize": 225280,
+        "totalIndexSize": 122880
+      },
+      "audit_log": {
+        "count": 505,
+        "size": 123966,
+        "storageSize": 20480,
+        "totalIndexSize": 81920
+      },
+      "app_user": {
+        "count": 3,
+        "size": 510,
+        "storageSize": 20480,
+        "totalIndexSize": 40960
+      },
+      "guard_rules": {
+        "count": 19,
+        "size": 3243,
+        "storageSize": 20480,
+        "totalIndexSize": 40960
+      }
+    },
+    "audit_bytes_per_event": 245.5
+  }
+}
